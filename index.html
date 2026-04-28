@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bouncing Ball</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.container{
+  position: relative;
+  width: 500px;
+  height: 1000px;
+}
+
+.ball{
+  width: 60px;
+  height: 60px;
+  background: rgb(20, 133, 240);
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bounce 3s infinite ease-in-out;
+}
+  
+@keyframes bounce{
+  0%{
+    top: 0;
+  }
+  50%{
+    top: 300px;
+  }
+  100%{
+    top: 0;
+  }
+}
+</style>
+
+</head>
+<body>
+
+  <h2> CSS Animation Bouncing Ball</h2>
+  <div class="container">
+    <div class="ball1"></div>
+  </div>
+
+</body>
+</html>
